@@ -383,16 +383,16 @@ if ( ! class_exists( 'GGA_Dynamic_Placeholder_Images_Settings' ) ) {
 		function section_header( $args ) {
 
 			switch ( $args['id'] ) {
-				case 'general';
+				case 'general':
 					include_once $this->plugin_base_dir . 'admin/partials/admin-general-header.php';
 					break;
-				case 'cache';
+				case 'cache':
 					include_once $this->plugin_base_dir . 'admin/partials/admin-cache-header.php';
 					break;
-				case 'api';
+				case 'api':
 					include_once $this->plugin_base_dir . 'admin/partials/admin-api-header.php';
 					break;
-				case 'help';
+				case 'help':
 					include_once $this->plugin_base_dir . 'admin/partials/admin-help-header.php';
 					break;
 			}
